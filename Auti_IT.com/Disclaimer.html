@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+          <meta charset="utf-8">         
+          <meta name="viewport" content="width=device-width, initial-scale=1">
+
+          <link href="https://getbootstrap.com/docs/5.2/assets/css/docs.css" rel="stylesheet">
+          <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+          <link href="styles.css" rel="stylesheet">
+          <link href="achtergrond.css" rel="stylesheet" />
+
+
+          <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    <title>Disclaimer</title>
+    </head>
+      <body class="p-3 m-0 border-0 bd-example">
+        <link href="stylefoto.css" rel="stylesheet" />
+
+
+<nav class="navbar navbar-expand-lg bg-light">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="home.html">Home</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="Social.html">Social</a>
+            </li>
+
+
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="Cognitive.html">Cognitive</a>
+            </li>
+
+ 
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="Hyperfocus and Hobby's.html">Hyperfocus and Hobby's</a>
+            </li>
+
+
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="Self-reliance.html">Self-reliance</a>
+            </li>
+
+   
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="Sensitivity.html">Sensitivity</a>
+            </li>
+
+
+                   
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="Quize.html">Quize</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="Disclaimer.html">Disclaimer</a>
+            </li>
+
+
+
+            <li class="nav-item dropdown">
+
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Media
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="https://www.boekscout.nl/shop2/boek/9789464895421">Bookshop</a></li>
+                <li><a class="dropdown-item" href="https://www.facebook.com/profile.php?id=100093420832487&locale=nl_NL">Facebook</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="https://www.linkedin.com/in/lars-bakker-523326209/">Linkedin</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+<h1><p><strong> Disclaimer </strong></p></h1>
+
+<p>
+As an addition, some disclaimers and references to avoid confusion.<br>
+Everything I write about autism and giftedness is based on my own experiences and discoveries. <br>
+No scientist or doctor was involved. Please keep this in mind when reading the content. <br>
+The stories on the website are accurate to my feelings and experience. <br>
+If an expert reads them, not all points will appear to be absolute falsehoods, but they will be nuanced or accompanied by comments.<br>
+This website was created as a final assignment for the Harvard CS50x course, with the idea that it will encourage further reading or understanding of the topic of autism and dual giftedness. <br>
+For further questions about the topic, please use recognized, scientifically proven sources.
+</p>
+
+<p>
+The image showing a course from a dinner was taken in the Ammolite restaurant, where photography is permitted.<br>
+The 11/12-year-old boy in the picture of the Slingshot ride is a Cartoon edit of a real photo of me.<br>
+
+The bookshop link leads to the webshop of a self-written book. <br>
+The book is only published in Dutch and is not available in English. <br>
+The LinkedIn and Facebook links lead to the social media platforms where I have a profile.
+</p>
+
+<p>
+<div>
+<img id="myImg4" src="Slingshot cartoon.png" 
+alt="Edit" 
+style="width:40%;max-width:200px">
+</p>
+
+<br><br>
+
+<p>
+<img id="myImg5" src="slingschot 2.png" 
+alt="Original picture" 
+style="width:40%;max-width:200px">
+</div>
+</p>
+
+<br><br>
+
+
+
+<div id="myModal4" class="modal4">
+  <span class="close4">&times;</span>
+  <img class="modal-content4" id="img04">
+  <div id="caption4"></div>
+</div>
+
+
+<script>
+
+var modal = document.getElementById("myModal4");
+
+
+var img = document.getElementById("myImg4");
+var modalImg = document.getElementById("img04");
+var captionText = document.getElementById("caption4");
+img.onclick = function(){
+  modal.style.display = "block";
+  modalImg.src = this.src;
+  captionText.innerHTML = this.alt;
+}
+
+
+var span = document.getElementsByClassName("close4")[0];
+
+span.onclick = function() { 
+  modal.style.display = "none";
+
+}
+</script>
+
+
+<div id="myModal5" class="modal5">
+  <span class="close5">&times;</span>
+  <img class="modal-content5" id="img05">
+  <div id="caption5"></div>
+</div>
+
+
+<script>
+
+var modal = document.getElementById("myModal5");
+
+
+var img = document.getElementById("myImg5");
+var modalImg = document.getElementById("img05");
+var captionText = document.getElementById("caption5");
+img.onclick = function(){
+  modal.style.display = "block";
+  modalImg.src = this.src;
+  captionText.innerHTML = this.alt;
+}
+
+
+var span = document.getElementsByClassName("close5")[0];
+
+span.onclick = function() { 
+  modal.style.display = "none";
+
+}
+</script>
+
+
+   </body>
+</html>
+
+ 
